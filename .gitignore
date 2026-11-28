@@ -1,0 +1,8 @@
+# Personal category list (import it with "DevDeck: Import categories from a file…")
+my-categories.json
+
+# Packaged builds
+*.vsix
+
+node_modules/
+.DS_Store

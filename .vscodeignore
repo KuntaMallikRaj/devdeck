@@ -1,0 +1,9 @@
+# Files left out of the published extension package
+.gitignore
+.vscodeignore
+test/**
+scripts/**
+my-categories.json
+*.vsix
+.DS_Store
+**/*.map

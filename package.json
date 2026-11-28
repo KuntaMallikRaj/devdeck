@@ -1,0 +1,124 @@
+{
+  "name": "devdeck",
+  "displayName": "DevDeck: Project Start Page & Progress",
+  "description": "A start page that asks what you're working on (Learning, Personal, Startup…) and opens those projects, plus private progress tracking: time, files changed, streaks and an activity heatmap. No account, no cloud, no git needed.",
+  "version": "1.0.0",
+  "publisher": "kuntamallikraj",
+  "author": {
+    "name": "KuntaMallikRaj"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e2e",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KuntaMallikRaj/devdeck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KuntaMallikRaj/devdeck/issues"
+  },
+  "homepage": "https://github.com/KuntaMallikRaj/devdeck#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "project manager",
+    "start page",
+    "workspace",
+    "projects",
+    "time tracking",
+    "productivity",
+    "heatmap",
+    "streak",
+    "frecency",
+    "dashboard"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "devdeck.show",
+        "title": "Where do you want to work?",
+        "category": "DevDeck"
+      },
+      {
+        "command": "devdeck.showProgress",
+        "title": "Show progress",
+        "category": "DevDeck"
+      },
+      {
+        "command": "devdeck.quickPick",
+        "title": "Quick pick a category",
+        "category": "DevDeck"
+      },
+      {
+        "command": "devdeck.importCategories",
+        "title": "Import categories from a file…",
+        "category": "DevDeck"
+      },
+      {
+        "command": "devdeck.exportCategories",
+        "title": "Export categories to a file…",
+        "category": "DevDeck"
+      },
+      {
+        "command": "devdeck.clearActivityData",
+        "title": "Delete all activity data…",
+        "category": "DevDeck"
+      }
+    ],
+    "configuration": {
+      "title": "DevDeck",
+      "properties": {
+        "devdeck.showOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show DevDeck automatically when VS Code opens an empty window."
+        },
+        "devdeck.trackActivity": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Track time and edits (files saved, lines added and removed) for the progress page. Stored only on this computer. Reload the window after changing."
+        },
+        "devdeck.sortFoldersBy": {
+          "type": "string",
+          "enum": [
+            "frecency",
+            "manual"
+          ],
+          "enumDescriptions": [
+            "Most used first: folders you open often and recently come first.",
+            "Keep folders in the order you added them."
+          ],
+          "default": "frecency",
+          "description": "How folders are ordered inside a category."
+        },
+        "devdeck.frecencyHalfLifeDays": {
+          "type": "number",
+          "default": 7,
+          "minimum": 1,
+          "description": "How fast old opens fade: a folder's 'most used' score halves every this many days."
+        },
+        "devdeck.showGitHealth": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show a Git health section (branch, uncommitted changes, unpushed commits) on the progress page."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "npx --yes @vscode/vsce@3 package"
+  }
+}
