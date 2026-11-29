@@ -1,5 +1,5 @@
 {
-  "name": "devdeck",
+  "name": "devdeck-start-page",
   "displayName": "DevDeck: Project Start Page & Progress",
   "description": "A start page that asks what you're working on (Learning, Personal, Startup…) and opens those projects, plus private progress tracking: time, files changed, streaks and an activity heatmap. No account, no cloud, no git needed.",
   "version": "1.0.0",
