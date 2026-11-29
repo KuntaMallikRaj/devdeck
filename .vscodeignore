@@ -3,6 +3,7 @@
 .vscodeignore
 test/**
 scripts/**
+media/**
 my-categories.json
 *.vsix
 .DS_Store

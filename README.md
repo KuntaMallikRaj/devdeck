@@ -4,10 +4,7 @@
 
 No account. No cloud. No git required. Everything stays on your computer.
 
-<!-- Screenshots: add images/start-page.png and images/progress.png, then uncomment.
-![DevDeck start page](images/start-page.png)
-![DevDeck progress page](images/progress.png)
--->
+![DevDeck: pick a category, open its projects, then see your progress](media/devdeck-demo.gif)
 
 ## Features
 
